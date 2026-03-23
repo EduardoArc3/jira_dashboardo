@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Jira Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Dashboard de Métricas</h1>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Completion (tiempo de completado)</h3>
+            <canvas id="completionChart"></canvas>
+        </div>
+
+        <div class="card">
+            <h3>Acceptance (ratio de aceptación)</h3>
+            <canvas id="ratioChart"></canvas>
+        </div>
+
+    </div>
+
+    <div class="card full">
+        <h3>Spend By Category (gasto por categoría)</h3>
+        <canvas id="gastoChart"></canvas>
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
